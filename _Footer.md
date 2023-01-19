@@ -35,9 +35,8 @@
 &nbsp;
 <img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/BarTender-Seagull-logo-500x265-e1568837185140%20(1).png"
      width="150" />
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/mojix.jpg" width="200" />
 &nbsp;
-<img src="https://raw.githubusercontent.com/wrightedu/Make-IT-Wright-2023/020201aec4a6cf817768f77c390de118330c1abb/images/MojixLogo01.pnc.svg"
-     width="150" />
 &nbsp;
 <img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/NovixxLogo01.png"
      width="135" />

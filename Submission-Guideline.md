@@ -6,7 +6,7 @@ If you have a specific challenge that interests your team please submit an **Ide
 
 Note: An Idea Submission does not guarantee which challenge your team will be assigned.
 
-## **Idea submission** guidelines: 
+## **Idea submission** guidelines 
 
 Your idea submission must include the following: 
 
@@ -17,7 +17,7 @@ Your idea submission must include the following:
 
 ---
 
-## Project Submission Guidelines:
+## Project Submission Guidelines
 
 
 **Project Submission** documents are due by 1:00pm EST Sunday Feb 5, 2023.  All projects must be submitted as a public GitHub repository.  The most current iteration on the main branch will be judged.  Please include the following:

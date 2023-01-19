@@ -1,4 +1,4 @@
-# Story Background for DSCA Single Purchase Order without Aggregation
+# Story Background
 
 CloudPharma, Inc is a small pharmaceutical company in Lofton,
 WI.  They are filling a purchase order `PO 1234566` from Real RX Distributors.
@@ -11,6 +11,8 @@ and uses their company prefix to assign globally unique numbers to their
 products and business locations.
 Download more information [here](https://www.gs1us.org/documents?Command=Core_Download&EntryId=1470)
 
+
+## Table
 
 First Name | Nyota
 -- | --
@@ -50,6 +52,8 @@ Dock GLN | 0850020317929
   |  
 
 ---
+
+## Label info
 
 CloudPharma created serialized case labels for the cases and
 then creates a pallet SSCC label.

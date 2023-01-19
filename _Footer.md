@@ -2,7 +2,7 @@
 ***
 # Thank You to Our Sponsors
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AIM-Chapters-OnLight_AIM-North%20America%20600x600.png" 
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/AIM-Chapters-OnLight_AIM-North%20America%20600x600.png" 
      width="150"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://logos-download.com/wp-content/uploads/2016/12/Avery_Dennison_logo_logotype-700x226.png" 
@@ -31,19 +31,24 @@
      width="100" />
 
 ***
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AwareLogo01.png" width="200" />
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/AwareLogo01.png" width="200" />
 &nbsp;
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/BarTender-Seagull-logo-500x265-e1568837185140%20(1).png"
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/BarTender-Seagull-logo-500x265-e1568837185140%20(1).png"
      width="150" />
 &nbsp;
-<img src="https://raw.githubusercontent.com/jeanneduckett/AIMGlobal/020201aec4a6cf817768f77c390de118330c1abb/images/MojixLogo01.pnc.svg"
+<img src="https://raw.githubusercontent.com/wrightedu/Make-IT-Wright-2023/020201aec4a6cf817768f77c390de118330c1abb/images/MojixLogo01.pnc.svg"
      width="150" />
 &nbsp;
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/NovixxLogo01.png"
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/NovixxLogo01.png"
      width="135" />
 &nbsp;
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/tsc-printronix-auto-id_logo.png"
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/tsc-printronix-auto-id_logo.png"
      width="125" />
 &nbsp;
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AIS%20Logo.jpg" width="200" />
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/AIS%20Logo.jpg" width="200" />
 &nbsp;
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/BlueStar.jpg" width="200" />
+&nbsp;
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Zebra.png" width="200" />
+&nbsp;
+

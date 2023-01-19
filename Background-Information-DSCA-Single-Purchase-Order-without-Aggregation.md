@@ -54,7 +54,7 @@ Dock GLN | 0850020317929
 CloudPharma created serialized case labels for the cases and
 then creates a pallet SSCC label.
 
-!(alt)[https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Challenge%203%20-%20DSCSA%20Secondary%20Packaging%20Example%20Drug.png?raw=true]
+[[https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Challenge%203%20-%20DSCSA%20Secondary%20Packaging%20Example%20Drug.png|alt=alt]]
 
-!(alt)[https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Challenge%203%20-%20Serialized%20Shipping%20Container%20Code%20.png?raw=trueg]
+[[https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Challenge%203%20-%20Serialized%20Shipping%20Container%20Code%20.png|alt=alt]]
 

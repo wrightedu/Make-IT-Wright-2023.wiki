@@ -47,6 +47,7 @@ The components of a whole chain, interoperable traceability system include:
 * Standard File Formats to enable syntactic interoperability (EPCIS XML) 
 * Traceability data sharing technologies to connect business systems (EPCIS Query, EDI, Blockchain, FTP) etc
 
-### Resources:
-[GS1 Traceability](https://www.gs1.org/traceability-retail)
-[GS1 Traceability Schema](https://www.gs1.org/docs/traceability/Tracebility%20Schema%20v7b.pdf)
+### Resources
+
+* [GS1 Traceability](https://www.gs1.org/traceability-retail)
+* [GS1 Traceability Schema](https://www.gs1.org/docs/traceability/Tracebility%20Schema%20v7b.pdf)

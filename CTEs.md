@@ -1,6 +1,6 @@
-# The following are the basic Critical Tracking Events for Traceability:
+# Critical Tracking Events for Traceability
 
-## Format for CTEs:
+## Format for CTEs
 
 ```
 Common Name for Event EPCIS Event Type - ACTION - bizstep - objects

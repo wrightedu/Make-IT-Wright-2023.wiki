@@ -1,0 +1,1 @@
+Welcome to the Make-IT-Wright-2023 wiki!  This will be a source of tons of useful info for defining our project space and outlining specific challenges.  This wiki will be updated frequently up until the competition date so check back often!

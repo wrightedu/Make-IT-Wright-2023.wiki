@@ -1,8 +1,13 @@
-## [Slides](https://github.com/wrightedu/Make-IT-Wright-2023/raw/main/presentations/Training-Session-1.pdf)
+### Slides
 
-## Full Webex video link
+[Download link for slide deck](https://github.com/wrightedu/Make-IT-Wright-2023/raw/main/presentations/Training-Session-1.pdf)
+
+---
+
+### Full Webex video link
 
 [Recording link](https://wright.webex.com/wright/ldr.php?RCID=7c6a8137867b1e4dab2cc1a75a00a854)
+
 Password: `pKbN3RhC`
 
 ---

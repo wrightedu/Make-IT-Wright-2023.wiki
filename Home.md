@@ -14,8 +14,8 @@ Supply chains are the backbone of commerce, critical to delivering the right pro
 
 In addition, companies increasingly prioritize traceability in their operations because of the growing demand for product transparency and evolving regulatory requirements. Food traceability isn’t just about knowing where your product is, it also entails knowing your supply chain and encouraging interoperability across a company IT system.
 
-So, what can a traceability system do for business? Traceability systems are one way to ensure that companies meet regulatory compliance, minimizes 
- contamination, reduce waste, conserve natural resources and enhances supply chain interoperability through standards. 
+So, what can a traceability system do for business? Traceability systems are one way to ensure that companies meet regulatory compliance, minimize
+ contamination, reduce waste, conserve natural resources and enhance supply chain interoperability through standards. 
 
 This Hackathon will focus on 2 specific industries which have regulated compliance for supply chain traceability: Pharma and Food. 
 
@@ -45,7 +45,7 @@ The components of a whole chain, interoperable traceability system include:
 * Readers that work with Data Carriers and enable data collection and sharing (IOS and Android based devices) Uniform Key Data Elements and Critical Tracking Events that describe traceability data (examples provided) 
 * Master Data to enable semantic interoperability (EPCIS Master Data, GDSN, FAO Code Lists, etc.) 
 * Standard File Formats to enable syntactic interoperability (EPCIS XML) 
-* Traceability data sharing technologies to connect business systems (EPCIS Query, EDI, Blockchain, FTP) etc
+* Traceability data sharing technologies to connect business systems (EPCIS Query, EDI, Blockchain, FTP) etc.
 
 ### Resources
 

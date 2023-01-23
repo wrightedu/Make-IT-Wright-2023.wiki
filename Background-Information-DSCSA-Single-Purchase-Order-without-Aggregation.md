@@ -6,7 +6,7 @@ CloudPharma adheres to the Drug Supply Chain Security Act (DSCSA) and will commi
 cases with the GTIN, lot code, expr date and serial number.
 The PO has 1 line item – 50 cases of Example Drug.
 
-Our manufacturer is at 123 Aerie Way, Lofton, WI 01234.  Our manufacturer is a member of the GS1 US
+Our manufacturer is at 123 Aerie Way, Lofton, WI 01234.  Our manufacturer is a member of GS1 US
 and uses their company prefix to assign globally unique numbers to their
 products and business locations.
 Download more information [here](https://www.gs1us.org/documents?Command=Core_Download&EntryId=1470)

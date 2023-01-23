@@ -1,8 +1,8 @@
 # Story Background 
 
-Real Rx Distributors, Inc is a pharmaceutical distributor pharmaceutical in Kalamazoo, MI.  They are filling a purchase order PO 8451 from Stay Well Hospital.  Stay Real Rx Distributors adheres to the Drug Supply Chain Security Act (DSCSA) and will pack the cases with the lot code, expr date and serial number.   The PO has 2 line items– 10 cases of Example Drug and 10 cases of Miracle Drug  .  Miracle Drug is stored at
+Real Rx Distributors, Inc is a pharmaceutical distributor in Kalamazoo, MI.  They are filling a purchase order PO 8451 from Stay Well Hospital.  Real Rx Distributors adheres to the Drug Supply Chain Security Act (DSCSA) and will pack the cases with the lot code, expr date and serial number.   The PO has 2 line items– 10 cases of Example Drug and 10 cases of Miracle Drug.  Miracle Drug is stored at ???
 
-Our distributor is at 740 Forest St, Kalamazoo, MI.  Our distributor is a member of the GS1 US and uses their company prefix to assign globally unique numbers to their business locations, they inventory the products they distribute under the manufacturer GTIN.  
+Our distributor is at 740 Forest St, Kalamazoo, MI.  Our distributor is a member of GS1 US and uses their company prefix to assign globally unique numbers to their business locations, they inventory the products they distribute under the manufacturer GTIN.  
 
 [Download more information](https://www.gs1us.org/documents?Command=Core_Download&EntryId=1470) 
 

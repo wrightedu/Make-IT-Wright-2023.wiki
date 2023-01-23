@@ -2,9 +2,9 @@
 
 Small processing business, Good Processing Inc located in Springfield, OH receives romaine lettuce and tomatoes, both on the Food Traceability List, and produces prepackaged salads for distribution.  In 2022 Good Processing Inc produced around 50, 000 prepackaged salads.  Romaine lettuce and tomatoes are on FDA Food traceability list https://www.fda.gov/food/food-safety-modernization-act-fsma/food-traceability-list requiring them to be traced.  In addition, since the final product is still raw and will be sold to other businesses that require them to be traced as well.
 
-Our processor is located at 600 Benjamin Dr, Springfield Ohio, and processes 1 thousand salads per day.  The salad is simple and contains 2 ingredients and a container: 1) Romaine lettuce and 2) Tomatoes with 3) 6'' x 6'' Compostable Hinged Containers - 500 ct.  They will receive 20 cases of bulk pack romaine lettuce, 10 cases of tomatoes and 2 cases of containers to process the 1,000 salads packaged into 4 cases of 25 salads each.  This receive event will be from the primary global location number (GLN) for the business to the processing facility.  Since this is a transformation event, the Good Processing will have to establish a traceability lot code and the lot code generator for the packaged salad.
+Our processor is located at 600 Benjamin Dr, Springfield Ohio, and processes 1 thousand salads per day.  The salad is simple and contains 2 ingredients and a container: 1) Romaine lettuce and 2) Tomatoes with 3) 6'' x 6'' Compostable Hinged Containers - 500 ct.  They will receive 20 cases of bulk pack romaine lettuce, 10 cases of tomatoes and 2 cases of containers to process the 1,000 salads packaged into 4 cases of 25 salads each.  This receive event will be from the primary global location number (GLN) for the business to the processing facility.  Since this is a transformation event, Good Processing will have to establish a traceability lot code and the lot code generator for the packaged salad.
 
-Our processor is a member of the GS1 US and uses their company prefix to assign globally unique numbers to his product and his business locations.
+Our processor is a member of GS1 US and uses their company prefix to assign globally unique numbers to his product and his business locations.
 
 ## Table
 

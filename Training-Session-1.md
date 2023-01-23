@@ -15,6 +15,6 @@ Password: `pKbN3RhC`
 Eventually I hope to edit and embed each section of the video below...  For now use the above Webex link and password.
 
 * [Role of Standards: Shawn Minehart]()
-* [Identification / Capture Standards: Mike Nolan, Amber Hall]()
+* [Identification / Capture Standards: Mike Nolan, Amber Walls]()
 * [GS1, Digital Link, Scan4Transport: Elizabeth Sinclair]()
 

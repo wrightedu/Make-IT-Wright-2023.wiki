@@ -1,8 +1,8 @@
 # Story Background
 
-Family-owned farm in Michigan that grow cucumbers. Michigan harvested nearly 35,000 acres of pickling cucumbers in 2018 — more than any other state.  Cucumbers are on FDA Food traceability list https://www.fda.gov/food/food-safety-modernization-act-fsma/food-traceability-list requiring them to be traced.
+Family-owned farm in Michigan that grow cucumbers, MS Farmer's farm. Michigan harvested nearly 35,000 acres of pickling cucumbers in 2018 — more than any other state.  Cucumbers are on FDA Food traceability list https://www.fda.gov/food/food-safety-modernization-act-fsma/food-traceability-list requiring them to be traced.
 
-Our farmer owns 320 acres and plants 2 fields in cucumber which he harvests on different days.  The coordinates for the field locations are Field A 42.55, -85.22 and Field B  42.54, -85.21.  He will harvest 500 cases of cucumbers on Feb 4, 2023.  After harvesting and packing them in cases he will quick chill them to 52 degrees Fahrenheit for transportation to the co-op which will repackage and distribute.   After Beth chills the produce she gets ready to ship it to the co-op by associating the cases with a serialized shipping code (SSCC) and load the product onto the truck.  Ms Farmer will be sending the produce to HomeGrown Co-Op.  Contact information for HomeGrown Co-Op is below
+Our farmer owns 320 acres and plants 2 fields in cucumber which he harvests on different days.  The coordinates for the field locations are Field A 42.55, -85.22 and Field B  42.54, -85.21.  He will harvest 500 cases of cucumbers on Feb 4, 2023.  After harvesting and packing them in cases he will quick chill them to 52 degrees Fahrenheit for transportation to the co-op which will repackage and distribute.   After Beth chills the produce she gets ready to ship it to the co-op by associating the cases with a serialized shipping code (SSCC) and load the product onto the truck.  MS Farmer will be sending the produce to HomeGrown Co-Op.  Contact information for HomeGrown Co-Op is below
 
 Our farmer has been a long-time member of the Produce Traceability Initiative (PTI) https://producetraceability.org/ and as such he joined GS1 US and has received a company prefix which he used to assign to his product and his business locations.
 
@@ -48,7 +48,7 @@ Receiving Dock GLN | 8100559300025
 
 ## Label info
 
-Ms Farmer uses 2 identification labels on her product  1) PTI Case Label for the product harvested from the field 2) Shipping Label for the co-op.  Both of these labels could either be barcode or rfid labels.
+MS Farmer uses 2 identification labels on her product  1) PTI Case Label for the product harvested from the field 2) Shipping Label for the co-op.  Both of these labels could either be barcode or rfid labels.
 
 [[https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/PTI%20Farmer%20Barcode.png|alt=alt]]
 

@@ -46,7 +46,7 @@ Quantity | 24
 Store at | 32   Degree F
   |  
   |  
-Customer | Feel Good   Hospital
+Customer | Stay Well Hospital
 First Name | Joseph
 Last Name | M'Benga
 Street Address | 1 Fort Baker
@@ -64,7 +64,7 @@ Dock GLN | 0810055930026
 ## Label info
 
 RealRX created a serialized shipping container code (SSCC)
-for the pallet and then packs the cases onto the pallet to ship to Feel Good
+for the pallet and then packs the cases onto the pallet to ship to Stay Well
 Hospital in California.
 
 [[https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Challenge%204%20-%20DSCSA%20Secondary%20Packaging%20Example%20Drug.png|alt=alt]]

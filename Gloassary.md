@@ -60,6 +60,7 @@ tags and readers for locating and identifying products)
 **Barcodes** - A method of representing data in a visual, machine-readable form. Initially, barcodes represented data by varying the widths, spacings and sizes of parallel lines. Two dimensional barcodes, where data is displayed as small marks in a two-dimensional grid, are replacing some of the older one dimensional barcodes.
 
 **UPC** – Universal Price Code – used on most retail products   
+![image](https://user-images.githubusercontent.com/42187364/214705774-bce386e0-0ce7-4e9b-a1d9-02ebb51de948.png)
 
 **Code 128** - Used for many applications including shipping labels
 ![image](https://user-images.githubusercontent.com/42187364/214704548-41c8d7d2-5cc7-4afb-abdc-2b296710bb21.png)

@@ -65,12 +65,11 @@ tags and readers for locating and identifying products)
 **UPC** – Universal Price Code – used on most retail products   
 ![image](https://user-images.githubusercontent.com/42187364/214705774-bce386e0-0ce7-4e9b-a1d9-02ebb51de948.png)
 
-**Code 128** - Used for many applications including shipping labels
-
+**Code 128** - Used for many applications including shipping labels  
 ![image](https://user-images.githubusercontent.com/42187364/214709505-36660e73-5355-4d59-9df0-b13f11449c45.png)
 
 **QR Code** – Quick Response code – Often used to link to a website  
-![image](https://user-images.githubusercontent.com/42187364/214706008-bd143eb1-5a8f-4324-97a4-31632401fcf5.png)
+![image](https://user-images.githubusercontent.com/42187364/214710022-b86f8800-1f04-4322-ad73-20d2a56fb971.png)
 
 **Datamatrix** – Used in the pharmaceutical industry and elsewhere   
 ![image](https://user-images.githubusercontent.com/42187364/214706257-eafa9669-c7bb-4f99-a34c-ac23601e0c81.png)

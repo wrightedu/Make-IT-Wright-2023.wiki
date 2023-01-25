@@ -6,6 +6,8 @@ etc.)
 **CTE - Critical Tracking Event** (An event recorded in EPCIS, e.g., Harvesting, Shipping, conversion,
 etc.)
 
+**CBV - Chartered Business Valuators**
+
 **DSCSA - Drug Supply Chain Security Act** (A US government regulation specifying rules for identifying
 and tracking pharmaceuticals)
 
@@ -18,10 +20,21 @@ for every physical object anywhere in the world, for all time.
 **EPCIS – Electronic Product Code Information System** (A global GS1 Standard for creating and sharing
 visibility event data)
 
+**FSMA 204 - Food Safety Modernization Act** Signed into law. Section 204 of FSMA, the Food Traceability Proposed Rule, calls for the FDA to create a list of foods (the Food Traceability List) that need additional recordkeeping and establish those recordkeeping requirements.
+
+**FTL - Food Traceability List**
+
+**GS1 TDS 2.0 Encoding Schemes**
+    **SGTIN+ - Serialized GTIN** An item identifier with a unique serial number for each item
+    **DSGTIN+ - Date SGTIN** As above but also includes a date
+    **SSCC+ - Serialized Shipping Container Code** An identifier placed on a container for shipping and tracking
+
 **GTIN – Global Identification Number** (A numerical code used to identify a product, similar to a UPC
 code).
 
 **KDE - Key Data Element**(An important element (descriptor) used in tracking)
+
+**NDC – National Drug Code**
 
 **RAC - Raw Agriculture Commodity** (Produce, etc., as it is produced and before it is processed, e.g.,
 raw, unsliced carrots)
@@ -29,4 +42,7 @@ raw, unsliced carrots)
 **RFID - Radio Frequency Identification** (Refers to a wireless system comprised of two components:
 tags and readers for locating and identifying products)
 
+**TLC - Traceability Lot Code**
+
 **UUID - Universally Unique Identifier** (A 128-bit label used for information in computer systems)
+

@@ -19,13 +19,13 @@ for every physical object anywhere in the world, for all time.
 
 **Barcode** - A method of representing data in a visual, machine-readable form. Initially, barcodes represented data by varying the widths, spacings and sizes of parallel lines. Two dimensional barcodes, where data is displayed as small marks in a two-dimensional grid, are replacing some of the older one dimensional barcodes.
 
-    **UPC** – Universal Price Code – used on most retail products   
+**--UPC** – Universal Price Code – used on most retail products   
 
-    **Code 128** – Used for many applications, including shipping labels   
+**--Code 128** – Used for many applications, including shipping labels   
 
-    **QR Code** – Quick Response code – Often used to link to a website  
+**--QR Code** – Quick Response code – Often used to link to a website  
 
-    **Datamatrix** – Used in the pharmaceutical industry and elsewhere   
+**--Datamatrix** – Used in the pharmaceutical industry and elsewhere   
 
 
 **EPCIS – Electronic Product Code Information System** (A global GS1 Standard for creating and sharing
@@ -36,11 +36,12 @@ visibility event data)
 **FTL - Food Traceability List**
 
 **GS1 TDS 2.0 Encoding Schemes**
-**    SGTIN+ - Serialized GTIN** An item identifier with a unique serial number for each item
 
-    **DSGTIN+ - Date SGTIN** As above but also includes a date
+**--SGTIN+ - Serialized GTIN** An item identifier with a unique serial number for each item
 
-    **SSCC+ - Serialized Shipping Container Code** An identifier placed on a container for shipping and tracking
+**--DSGTIN+ - Date SGTIN** As above but also includes a date
+
+**--SSCC+ - Serialized Shipping Container Code** An identifier placed on a container for shipping and tracking
 
 **GTIN – Global Identification Number** (A numerical code used to identify a product, similar to a UPC
 code).

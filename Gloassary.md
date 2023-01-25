@@ -3,7 +3,7 @@ Glossary
 **AI – Application Identifier** (Identifies the type of data for an extended attribute, e.g., date, batch/lot,
 etc.)
 
-**CTE - Critical Tracking Event ** (An event recorded in EPCIS, e.g., Harvesting, Shipping, conversion,
+**CTE - Critical Tracking Event** (An event recorded in EPCIS, e.g., Harvesting, Shipping, conversion,
 etc.)
 
 **DSCSA - Drug Supply Chain Security Act** (A US government regulation specifying rules for identifying
@@ -21,12 +21,12 @@ visibility event data)
 **GTIN – Global Identification Number** (A numerical code used to identify a product, similar to a UPC
 code).
 
-**KDE - Key Data Element **(An important element (descriptor) used in tracking)
+**KDE - Key Data Element**(An important element (descriptor) used in tracking)
 
-**RAC - Raw Agriculture **Commodity (Produce, etc., as it is produced and before it is processed, e.g.,
+**RAC - Raw Agriculture Commodity** (Produce, etc., as it is produced and before it is processed, e.g.,
 raw, unsliced carrots)
 
-**RFID - Radio Frequency Identification **(Refers to a wireless system comprised of two components:
+**RFID - Radio Frequency Identification** (Refers to a wireless system comprised of two components:
 tags and readers for locating and identifying products)
 
-**UUID - Universally Unique Identifier **(A 128-bit label used for information in computer systems)
+**UUID - Universally Unique Identifier** (A 128-bit label used for information in computer systems)

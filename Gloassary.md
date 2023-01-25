@@ -3,7 +3,7 @@ Glossary
 **AI – Application Identifier** (Identifies the type of data for an extended attribute, e.g., date, batch/lot,
 etc.)
 
-**CTE - Critical Tracking Event **(An event recorded in EPCIS, e.g., Harvesting, Shipping, conversion,
+**CTE - Critical Tracking Event ** (An event recorded in EPCIS, e.g., Harvesting, Shipping, conversion,
 etc.)
 
 **DSCSA - Drug Supply Chain Security Act** (A US government regulation specifying rules for identifying

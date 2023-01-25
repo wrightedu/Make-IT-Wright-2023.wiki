@@ -66,6 +66,7 @@ tags and readers for locating and identifying products)
 ![image](https://user-images.githubusercontent.com/42187364/214704548-41c8d7d2-5cc7-4afb-abdc-2b296710bb21.png)
 
 **QR Code** – Quick Response code – Often used to link to a website  
+![image](https://user-images.githubusercontent.com/42187364/214706008-bd143eb1-5a8f-4324-97a4-31632401fcf5.png)
 
 **Datamatrix** – Used in the pharmaceutical industry and elsewhere   
  

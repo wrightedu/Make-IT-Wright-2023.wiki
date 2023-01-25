@@ -61,8 +61,7 @@ tags and readers for locating and identifying products)
 
 **UPC** – Universal Price Code – used on most retail products   
 
-**Code 128** – Used for many applications, including shipping labels   
-https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Barcode128.jpg
+**Code 128** - Used for many applications including shipping labels
 ![image](https://user-images.githubusercontent.com/42187364/214704548-41c8d7d2-5cc7-4afb-abdc-2b296710bb21.png)
 
 **QR Code** – Quick Response code – Often used to link to a website  

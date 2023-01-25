@@ -36,8 +36,10 @@ visibility event data)
 **FTL - Food Traceability List**
 
 **GS1 TDS 2.0 Encoding Schemes**
-    **SGTIN+ - Serialized GTIN** An item identifier with a unique serial number for each item
+**    SGTIN+ - Serialized GTIN** An item identifier with a unique serial number for each item
+
     **DSGTIN+ - Date SGTIN** As above but also includes a date
+
     **SSCC+ - Serialized Shipping Container Code** An identifier placed on a container for shipping and tracking
 
 **GTIN – Global Identification Number** (A numerical code used to identify a product, similar to a UPC
@@ -69,4 +71,5 @@ tags and readers for locating and identifying products)
 ![image](https://user-images.githubusercontent.com/42187364/214706008-bd143eb1-5a8f-4324-97a4-31632401fcf5.png)
 
 **Datamatrix** – Used in the pharmaceutical industry and elsewhere   
+![image](https://user-images.githubusercontent.com/42187364/214706257-eafa9669-c7bb-4f99-a34c-ac23601e0c81.png)
  

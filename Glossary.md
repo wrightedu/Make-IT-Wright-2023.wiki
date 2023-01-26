@@ -1,41 +1,27 @@
-**AI – Application Identifier** (Identifies the type of data for an extended attribute, e.g., date, batch/lot,
-etc.)
+A Glossary of terms used through this wiki:
 
-**CTE - Critical Tracking Event** (An event recorded in EPCIS, e.g., Harvesting, Shipping, conversion,
-etc.)
+* **[[Barcode]]** - A method of representing data in a visual, machine-readable form. 
+  * **[[UPC]]** - Universal Price Code, 1-D barcode used on most retail products   
+  * **[[Code 128]]** - 1-D barcode used for many applications, including shipping labels   
+  * **[[QR Code]]** - Quick Response Code, 2-D barcode often used to link to a website  
+  * **[[Datamatrix]]** - 2-D barcode used in the pharmaceutical industry and elsewhere   
 
-**CBV - Chartered Business Valuators**
+---
 
-**DSCSA - Drug Supply Chain Security Act** (A US government regulation specifying rules for identifying
-and tracking pharmaceuticals)
+* **[[AI]]** - Application Identifier, identifies the type of data for an extended attribute, e.g. date, batch/lot, etc.
+* **[[EPC]]** - Electronic Product Code, a code designed as a universal identifier that provides a unique identity for every physical object anywhere in the world, for all time.
+* **[[EPCIS]]** - Electronic Product Code Information System, a global GS1 Standard for creating and sharing visibility event data
+  * **[[Element String]]** - A format used by GS1 to identify the data in an EPC or barcode in human readable form
+  * **[[CTE]]** - Critical Tracking Event, an event recorded in EPCIS, e.g., Harvesting, Shipping, conversion, etc.
 
-**Element String** – (A format used by GS1 to identify the data in an EPC or barcode in human readable
-form)
-
-**EPC - Electronic Product Code** (A code designed as a universal identifier that provides a unique identity
-for every physical object anywhere in the world, for all time.
-
-**Barcode** - A method of representing data in a visual, machine-readable form. Initially, barcodes represented data by varying the widths, spacings and sizes of parallel lines. Two dimensional barcodes, where data is displayed as small marks in a two-dimensional grid, are replacing some of the older one dimensional barcodes.
-
-**UPC** – Universal Price Code – used on most retail products   
-
-**Code 128** – Used for many applications, including shipping labels   
-
-**QR Code** – Quick Response code – Often used to link to a website  
-
-**Datamatrix** – Used in the pharmaceutical industry and elsewhere   
+* **[[CBV]]** - Chartered Business Valuators
+* **[[DSCSA]]** - Drug Supply Chain Security Act, a US government regulation specifying rules for identifying and tracking pharmaceuticals
+* **[[FSMA 204]]** - Food Safety Modernization Act, Signed into law. Section 204 of FSMA, the Food Traceability Proposed Rule, calls for the FDA to create a list of foods (the Food Traceability List) that need additional recordkeeping and establish those recordkeeping requirements.
+* **[[FTL]]** - Food Traceability List
 
 
-**EPCIS – Electronic Product Code Information System** (A global GS1 Standard for creating and sharing
-visibility event data)
-
-**FSMA 204 - Food Safety Modernization Act** Signed into law. Section 204 of FSMA, the Food Traceability Proposed Rule, calls for the FDA to create a list of foods (the Food Traceability List) that need additional recordkeeping and establish those recordkeeping requirements.
-
-**FTL - Food Traceability List**
-
-**GS1 TDS 2.0 Encoding Schemes**
-
-**SGTIN+ - Serialized GTIN** An item identifier with a unique serial number for each item
+* **GS1 TDS 2.0 Encoding Schemes**
+  * **[[SGTIN]]** - Serialized GTIN, an item identifier with a unique serial number for each item
 
 **DSGTIN+ - Date SGTIN** As above but also includes a date
 
@@ -58,17 +44,4 @@ tags and readers for locating and identifying products)
 
 **UUID - Universally Unique Identifier** (A 128-bit label used for information in computer systems)
 
-**Barcodes** - A method of representing data in a visual, machine-readable form. Initially, barcodes represented data by varying the widths, spacings and sizes of parallel lines. Two dimensional barcodes, where data is displayed as small marks in a two-dimensional grid, are replacing some of the older one dimensional barcodes.
-
-**UPC** – Universal Price Code – used on most retail products   
-![image](https://user-images.githubusercontent.com/42187364/214710455-616283cb-4cbf-4ad8-922d-bd0302fd2296.png)
-
-**Code 128** - Used for many applications including shipping labels  
-![image](https://user-images.githubusercontent.com/42187364/214709505-36660e73-5355-4d59-9df0-b13f11449c45.png)
-
-**QR Code** – Quick Response code – Often used to link to a website  
-![image](https://user-images.githubusercontent.com/42187364/214710022-b86f8800-1f04-4322-ad73-20d2a56fb971.png)
-
-**Datamatrix** – Used in the pharmaceutical industry and elsewhere   
-![image](https://user-images.githubusercontent.com/42187364/214706257-eafa9669-c7bb-4f99-a34c-ac23601e0c81.png)
  

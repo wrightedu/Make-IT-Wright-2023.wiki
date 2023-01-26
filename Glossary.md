@@ -15,33 +15,23 @@ A Glossary of terms used through this wiki:
   * **[[CTE]]** - Critical Tracking Event, an event recorded in EPCIS, e.g., Harvesting, Shipping, conversion, etc.
 
 * **[[CBV]]** - Chartered Business Valuators
-* **[[DSCSA]]** - Drug Supply Chain Security Act, a US government regulation specifying rules for identifying and tracking pharmaceuticals
+
 * **[[FSMA 204]]** - Food Safety Modernization Act, Signed into law. Section 204 of FSMA, the Food Traceability Proposed Rule, calls for the FDA to create a list of foods (the Food Traceability List) that need additional recordkeeping and establish those recordkeeping requirements.
 * **[[FTL]]** - Food Traceability List
+* **[[RAC]]** - Raw Agriculture Commodity, produce, etc., as it is produced and before it is processed, e.g., raw, unsliced carrots
+* **[[KDE]]** - Key Data Element, an important element (descriptor) used in tracking
 
+* **[[DSCSA]]** - Drug Supply Chain Security Act, a US government regulation specifying rules for identifying and tracking pharmaceuticals
+* **[[NDC]]** - National Drug Code
 
-* **GS1 TDS 2.0 Encoding Schemes**
-  * **[[SGTIN]]** - Serialized GTIN, an item identifier with a unique serial number for each item
+### GS1 TDS 2.0 Encoding Schemes
+  
+* **[[GTIN]]** - Global Identification Number, a numerical code used to identify a product, similar to a UPC
+* **[[SGTIN]]** - Serialized GTIN, an item identifier with a unique serial number for each item
+* **[[DSGTIN]]** - Date SGTIN, as above but also includes a date
+* **[[SSCC]]** - Serialized Shipping Container Code, an identifier placed on a container for shipping and tracking
 
-**DSGTIN+ - Date SGTIN** As above but also includes a date
-
-**SSCC+ - Serialized Shipping Container Code** An identifier placed on a container for shipping and tracking
-
-**GTIN – Global Identification Number** (A numerical code used to identify a product, similar to a UPC
-code).
-
-**KDE - Key Data Element**(An important element (descriptor) used in tracking)
-
-**NDC – National Drug Code**
-
-**RAC - Raw Agriculture Commodity** (Produce, etc., as it is produced and before it is processed, e.g.,
-raw, unsliced carrots)
-
-**RFID - Radio Frequency Identification** (Refers to a wireless system comprised of two components:
-tags and readers for locating and identifying products)
-
-**TLC - Traceability Lot Code**
-
-**UUID - Universally Unique Identifier** (A 128-bit label used for information in computer systems)
-
+* **[[RFID]]** - Radio Frequency Identification, refers to a wireless system comprised of two components: tags and readers for locating and identifying products)
+* **[[TLC]]** - Traceability Lot Code
+* **[[UUID]]** - Universally Unique Identifier, a 128-bit label used for information in computer systems
  

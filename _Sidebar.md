@@ -1,10 +1,8 @@
-[[Home]]
-
-[[Training Sessions]]
-
-[[Glossary]]
-
-[[Tools]]
+* [[Home]]
+* [[Training Sessions]]
+* [[Glossary]]
+  * [[Glossary#Data-Carriers]]
+* [[Tools]]
 
 [[Make IT Wright Judging Criteria]]
 

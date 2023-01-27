@@ -42,7 +42,7 @@ Thursday, Feb. 2, 2023
 
 ### Slides
 
-[Download link for slide deck](https://github.com/wrightedu/Make-IT-Wright-2023/raw/main/presentations/Training-Session-1.pdf)
+[Slides Not ready yet!](https://github.com/wrightedu/Make-IT-Wright-2023/raw/main/presentations/Training-Session-3.pdf)
 
 ### Video Links
 

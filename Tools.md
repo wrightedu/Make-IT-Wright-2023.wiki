@@ -14,4 +14,4 @@
 ### [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
 ### [FlureeDB Free Blockchain Database](http://flur.ee/)
 ### [GS1 Application Identifiers](https://www.gs1.org/standards/barcodes/application-identifiers)
-### [GS1 TDS 2.0 Encoder-Decoder](https://github.com/wrightedu/Make-IT-Wright-2023/wiki/GS1-TDS-2.0-Information)
+### [GS1 TDS 2.0 Encoder-Decoder](https://github.com/wrightedu/Make-IT-Wright-2023/tree/main/GS1%20TDS%202.0%20Information)

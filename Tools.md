@@ -4,6 +4,7 @@
 ### [FreEPCIS](https://freepcis.gs1.org/ui/home)
 ### [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
 ### [GS1 EPC Encoder/Decoder (web)](https://www.gs1us.org/tools/epc-encoder-decoder)
+### [GS1 TDS 2.0 Encoder/Decoder](https://github.com/wrightedu/Make-IT-Wright-2023/tree/main/GS1%20TDS%202.0%20Information)
 ### [GS1 Company Database](https://www.gs1us.org/tools/gs1-company-database-gepir)
 ### [Build a Sample UPC Barcode](https://www.gs1us.org/tools/build-a-sample-upc-barcode)
 ### [Barcode Generator](https://barcode.tec-it.com/en/)
@@ -14,4 +15,3 @@
 ### [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
 ### [FlureeDB Free Blockchain Database](http://flur.ee/)
 ### [GS1 Application Identifiers](https://www.gs1.org/standards/barcodes/application-identifiers)
-### [GS1 TDS 2.0 Encoder/Decoder](https://github.com/wrightedu/Make-IT-Wright-2023/tree/main/GS1%20TDS%202.0%20Information)

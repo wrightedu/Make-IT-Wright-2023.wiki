@@ -3,7 +3,7 @@
 ### [Visibility Workbench](https://epcisworkbench.gs1.org/)
 ### [FreEPCIS](https://freepcis.gs1.org/ui/home)
 ### [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
-### [EPC Encoder/Decoder](https://www.gs1us.org/tools/epc-encoder-decoder)
+### [GS1 EPC Encoder/Decoder (web)](https://www.gs1us.org/tools/epc-encoder-decoder)
 ### [GS1 Company Database](https://www.gs1us.org/tools/gs1-company-database-gepir)
 ### [Build a Sample UPC Barcode](https://www.gs1us.org/tools/build-a-sample-upc-barcode)
 ### [Barcode Generator](https://barcode.tec-it.com/en/)

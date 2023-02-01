@@ -30,15 +30,17 @@ Thursday, Jan. 26, 2023.
 
 ### Video Links
 
-[Webex recording link](https://wright.webex.com/wright/ldr.php?RCID=49b568ce692da8d74a0f4e6d5f94d374)
-
-Password: CtzJnxd9
+[![Thermal Printers](https://img.youtube.com/vi/xbdFFsI6Reg/0.jpg)](https://www.youtube.com/watch?v=xbdFFsI6Reg)
+[![NOVEXX Printers](https://img.youtube.com/vi/dKJKWCgJeZQ/0.jpg)](https://www.youtube.com/watch?v=dKJKWCgJeZQ)
+[![TDS 2.0](https://img.youtube.com/vi/yqum_Ms1U7A/0.jpg)](https://www.youtube.com/watch?v=yqum_Ms1U7A)
+[![Encoding and Decoding RFID](https://img.youtube.com/vi/lzvFcUbQXc0/0.jpg)](https://www.youtube.com/watch?v=lzvFcUbQXc0)
+[![RFID and Barcode Readers](https://img.youtube.com/vi/hmMMjhiRdtk/0.jpg)](https://www.youtube.com/watch?v=hmMMjhiRdtk)
 
 ---
 
 ## Training Session 3
 
-Thursday, Feb. 2, 2023
+Thursday, Feb. 2, 2023 (starts @ 5:00pm, which is **30 minutes earlier than previous trainings!**)
 
 ### Slides
 

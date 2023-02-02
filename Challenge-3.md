@@ -1,4 +1,6 @@
-# Story Background
+# DSCA Single Purchase Orderwithout Aggregation
+
+## Background
 
 CloudPharma, Inc is a small pharmaceutical company in Lofton,
 WI.  They are filling a purchase order `PO 1234566` from Real RX Distributors.
@@ -9,10 +11,11 @@ The PO has 1 line item – 50 cases of Example Drug.
 Our manufacturer is at 123 Aerie Way, Lofton, WI 01234.  Our manufacturer is a member of GS1 US
 and uses their company prefix to assign globally unique numbers to their
 products and business locations.
+
 Download more information [here](https://www.gs1us.org/documents?Command=Core_Download&EntryId=1470)
 
 
-## Table
+### Data
 
 First Name | Nyota
 -- | --
@@ -53,7 +56,7 @@ Dock GLN | 0850020317929
 
 ---
 
-## Label info
+### Label info
 
 CloudPharma created serialized case labels for the cases and
 then creates a pallet SSCC label.
@@ -63,4 +66,25 @@ then creates a pallet SSCC label.
 ---
 
 [[https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Challenge%203%20-%20Serialized%20Shipping%20Container%20Code%20.png|alt=SSCC Label]]
+
+
+## Challenge details
+
+In this challenge a pharmaceutical company, CloudPharma Inc. will create a single purchase order without aggregation. They are going to ship 100 cases of Example Drug to Real RX Distributors.  The solution will create three events. Each solution should have an RFID tag or label that is created at one step and capture at another. Sensor data should be automatically captured during one of the events. 
+
+#### **Events**
+
+* Commission Cases 
+* Commission SSCC
+* Ship product
+
+The Drug Supply Chain Security Act (DSCSA) sets out multiple phases of compliance that started Nov. 27, 2013 and will finish rolling out Nov. 27, 2023. This includes: Electronic product tracing with Transaction Information, Transaction History and Transaction Statements. Knowing the DSCSA requirement for manufacturers is now more important than ever.
+
+#### **Product identifiers** 
+
+Printing or attaching a scanned product identifier on the smallest saleable packages and homogenous cases of drugs. The identifier must meet the FDA Standard Numerical Identifier (SNI) requirement and contained the GTIN with embedded NDC, Lot Number, Serial Number, and the Expiration Date.
+
+#### **Interoperable electronic tracing** 
+
+By Nov. 27, 2023, the FDA requires interoperable electronic tracing of product at the unit packaging level. Manufacturers need to aggregate unit packages to case packages, case packages to pallet, and provide the aggregated shipment data to downstream trading partners.  Wholesale Distributors will not accept DSCSA products that are not serialized or aggregated starting Nov. 27, 2023.
 

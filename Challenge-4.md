@@ -1,4 +1,6 @@
-# Story Background 
+# DSCSA Warehouse Aggregation from each to pallet
+
+## Background 
 
 Real Rx Distributors, Inc is a pharmaceutical distributor in Kalamazoo, MI.  They are filling a purchase order PO 8451 from Stay Well Hospital.  Real Rx Distributors adheres to the Drug Supply Chain Security Act (DSCSA) and will pack the cases with the lot code, expr date and serial number.   The PO has 2 line items– 10 cases of Example Drug and 10 cases of Miracle Drug.  Miracle Drug is stored at ???
 
@@ -6,7 +8,7 @@ Our distributor is at 740 Forest St, Kalamazoo, MI.  Our distributor is a member
 
 [Download more information](https://www.gs1us.org/documents?Command=Core_Download&EntryId=1470) 
 
-## Table
+## Data
 
 First Name | Bob
 -- | --
@@ -61,7 +63,7 @@ Business Location GLN | 0810055930012
 Dock GLN | 0810055930026
   |  
 
-## Label info
+### Label info
 
 RealRX created a serialized shipping container code (SSCC)
 for the pallet and then packs the cases onto the pallet to ship to Stay Well
@@ -72,4 +74,24 @@ Hospital in California.
 [[https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Challenge%204%20-%20DSCSA%20Secondary%20Packaging%20Miracle%20Drug.png|alt=alt]]
 
 [[https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/Challenge%204%20-%20SSCC.png|alt=alt]]
+
+## Challenge details
+
+In this challenge a pharmaceutical distribution company, Real Rx Distributors will fulfill a purchase order by aggregating the 10 cases of 2 different products onto the pallet, shipping the pallet and receiving the pallet at Stay Well Hospital. They are going to ship ten cases of Example Drug and ten cases of Miracle Drug. The solution will create three events. Each solution should have an RFID tag or label that is created at one step and capture at another. Temperature must be maintained on Miracle Drug at 32 Degree Fahrenheit.  Sensor data should be automatically captured during one of the event. 
+
+#### Events
+
+* Pack Example Drug and Miracle Drug on Pallet
+* Shipping Pallet
+* Receive Pallet 
+
+The Drug Supply Chain Security Act (DSCSA) sets out multiple phases of compliance that started Nov. 27, 2013 and finish rolling out Nov. 27, 2023. This includes: Electronic product tracing with Transaction Information, Transaction History and Transaction Statements. Knowing the DSCSA requirement for manufacturers is now more important than ever.
+
+#### Product identifiers
+
+Printing or attaching a scanned product identifier on the smallest saleable packages and homogenous cases of drugs. The identifier must meet the FDA Standard Numerical Identifier (SNI) requirement and contained the GTIN with embedded NDC, Lot Number, Serial Number, and the Expiration Date.
+
+#### Interoperable electronic tracing
+
+By Nov. 27, 2023, the FDA requires interoperable electronic tracing of product at the unit packaging level. Manufacturers need to aggregate unit packages to case packages, case packages to pallet, and provide the aggregated shipment data to downstream trading partners. Wholesale Distributors will not accept DSCSA products that are not serialized or aggregated starting Nov. 27, 2023.
 

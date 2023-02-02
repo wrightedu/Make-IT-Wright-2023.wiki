@@ -65,26 +65,26 @@ In this challenge the farmer harvests and cools the produce before sending to th
 2) Chill produce
 3) Ship the produce 
 
-#### ** Harvesting KDEs** (Key Data Elements) (Raw agricultural commodities (RACs) not obtained from a fishing vessel)
+#### Harvesting KDEs (Key Data Elements) (Raw agricultural commodities (RACs) not obtained from a fishing vessel)
 
 * Location description for the immediate subsequent recipient (other than a transporter) of the food
 * Commodity and, if applicable, variety of the food
 * Quantity and unit of measure of the food
 * Location description for the farm where the food was harvested
 
-##### **For produce**
+##### For produce
 
 * Name of the field or other growing area from which the food was harvested (must correspond to the name used by the grower), or other information identifying the harvest location at least as precisely as field or growing area
 * Date of harvesting
 * Reference document type and reference document number
 
-##### **Provide to the Initial Packer**
+##### Provide to the Initial Packer
 
 * Business name
 * Phone number
 * Harvesting KDEs (except the reference document type and reference document number)
 
-### **Cooling KDEs**  (RACs not obtained from a fishing vessel)
+### Cooling KDEs (RACs not obtained from a fishing vessel)
 
 * Location description for the immediate subsequent recipient (other than a transporter) of the food
 * Commodity and, if applicable, variety of the food
@@ -94,7 +94,7 @@ In this challenge the farmer harvests and cools the produce before sending to th
 * Location description for the farm where the food was harvested
 * Reference document type and reference document number
 
-##### **Provide to the Initial Packer**
+##### Provide to the Initial Packer
 
 * Cooling KDEs (except the reference document type and reference document number)
 

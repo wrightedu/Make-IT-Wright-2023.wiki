@@ -16,7 +16,7 @@ This is a list of some tools that will be helpful for some or all of the challen
 * [GS1 Application Identifiers](https://www.gs1.org/standards/barcodes/application-identifiers)
 * [Avery RFID Date Encoder](https://github.com/wrightedu/Make-IT-Wright-2023/tree/main/RFIDDateEncoder-Decoder)
 
-### Barcode Generators
+### Barcode
 
 * [Barcode Generator](https://barcode.tec-it.com/en/)
 * [QR Code Generator](https://www.qr-code-generator.com/)

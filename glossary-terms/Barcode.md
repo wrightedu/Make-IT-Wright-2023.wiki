@@ -16,3 +16,8 @@ A method of representing data in a visual, machine-readable form. Initially, bar
 
 ![Datamatrix](https://user-images.githubusercontent.com/42187364/214706257-eafa9669-c7bb-4f99-a34c-ac23601e0c81.png)
 
+### Tools
+
+Barcode generators and other tools can be found under [Barcode Tools](Tools#Barcode)
+
+

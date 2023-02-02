@@ -20,3 +20,6 @@ Application Identifier number | description
 
 [Full list of Application Identifiers](https://www.databar-barcode.info/application-identifiers/)
 
+### Tools
+
+Application Identifier (AI) tools can be found under [Data Encoding / Deconding Tools](Tools#Data-Encoding-and-Decoding)

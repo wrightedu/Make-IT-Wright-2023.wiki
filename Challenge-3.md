@@ -1,4 +1,4 @@
-# DSCA Single Purchase Orderwithout Aggregation
+# DSCA Single Purchase Order without Aggregation
 
 ## Background
 

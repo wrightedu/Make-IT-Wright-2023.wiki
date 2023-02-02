@@ -10,10 +10,10 @@ For starters check out these videos to get a feel for the problem space:
 
 ### Challenge Information is live!
 
-* [[Challenge 1]]
-* [[Challenge 2]]
-* [[Challenge 3]]
-* [[Challenge 4]]
+* [[Challenge 1]]: App for farmers to meet FSMA 204: Farm CTE - KDE
+* [[Challenge 2]]: App for food processors to create a simple salad and capture the FSMA 204 Events
+* [[Challenge 3]]: DSCA Single Purchase Order without Aggregation
+* [[Challenge 4]]: DSCSA Warehouse Aggregation from each to pallet
 
 ### Background information
 

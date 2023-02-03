@@ -48,8 +48,6 @@ Password: hEgyH55Z
 
 [Download link for slide deck](https://github.com/wrightedu/Make-IT-Wright-2023/raw/main/presentations/Training-Session-3.pdf)
 
-
-
 ### Video Links
 
 [Webex meeting link](https://wright.webex.com/wright/j.php?MTID=m8e53f4613ee8a7891f9fa0cc11fa5b22)

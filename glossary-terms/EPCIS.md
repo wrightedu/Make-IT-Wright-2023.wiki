@@ -28,4 +28,9 @@ Accurate overview of product inventory or equipment availability across networks
 Expiration of perishable assets (e.g., vaccines) to ensure timely use and first-in/first-out distribution
 Certification details associated with harvest, production, shipments and locations, such as reduction of carbon emissions or efficient use of water and land
 
+### Tools
+
+EPCIS tools can be found on the Tools page under [EPCIS Tools](Tools#EPCIS)
+
 [EPCIS 1.2 Artifacts](https://www.gs1.org/standards/epcis/artifacts/1-2)
+

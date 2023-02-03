@@ -40,9 +40,6 @@ Thursday, Jan. 26, 2023.
 
 ## Training Session 3
 
-[Recording link](https://wright.webex.com/wright/ldr.php?RCID=0b8316626f575581ff8d87f4b6d3e818)
-
-Password: hEgyH55Z
 
 ### Slides
 
@@ -50,5 +47,7 @@ Password: hEgyH55Z
 
 ### Video Links
 
-[Webex meeting link](https://wright.webex.com/wright/j.php?MTID=m8e53f4613ee8a7891f9fa0cc11fa5b22)
+[Recording link](https://wright.webex.com/wright/ldr.php?RCID=0b8316626f575581ff8d87f4b6d3e818)
+
+Password: hEgyH55Z
 

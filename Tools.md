@@ -6,6 +6,14 @@ This is a list of some tools that will be helpful for some or all of the challen
 
 * [EPCIS Workbench](https://epcisworkbench.gs1.org/)
 * [FreEPCIS](https://freepcis.gs1.org/ui/home)
+* [EPCIS 1.2 Artifacts](https://www.gs1.org/standards/epcis/artifacts/1-2)
+
+##### Open Source EPCIS servers
+
+* [FlureeDB Free Blockchain Database](http://flur.ee/)
+* [Oliot Project Overview](http://gs1oliot.github.io/oliot/)
+* [Oliot Project Github](https://github.com/gs1oliot/epcis)
+* [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
 
 ### Data Encoding and Decoding 
 
@@ -24,9 +32,5 @@ This is a list of some tools that will be helpful for some or all of the challen
 
 ### Other
 
-* [Oliot Project Overview](http://gs1oliot.github.io/oliot/)
-* [Oliot Project Github](https://github.com/gs1oliot/epcis)
-* [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
-* [FlureeDB Free Blockchain Database](http://flur.ee/)
 * [GS1 Company Database](https://www.gs1us.org/tools/gs1-company-database-gepir)
 

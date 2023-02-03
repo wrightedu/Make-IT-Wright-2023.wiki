@@ -8,25 +8,25 @@ GS1 recognises the constant evolution of business requirements and of the techno
 
 EPCIS / CBV 2.0 adds support for:
 
-Sensor data for monitoring the condition of assets (e.g., in cold chains) and industrial IoT processes
-Certification details pertaining to products, organisations and locations
-Linked, browsable online definitions for all event data fields and classes, code lists and values 
-JSON / JSON-LD syntax which is developer-friendly
-REST API for capture and query of event data, easing integration of EPCIS into evolving applications
-GS1 Digital Link URI syntax to express GS1 identifiers within EPCIS event data
+* Sensor data for monitoring the condition of assets (e.g., in cold chains) and industrial IoT processes
+* Certification details pertaining to products, organisations and locations
+* Linked, browsable online definitions for all event data fields and classes, code lists and values 
+* JSON / JSON-LD syntax which is developer-friendly
+* REST API for capture and query of event data, easing integration of EPCIS into evolving applications
+* GS1 Digital Link URI syntax to express GS1 identifiers within EPCIS event data
  
 
-Business Benefits
+### Business Benefits
 
 EPCIS is a traceability event messaging standard that enables supply chain visibility through sharing event data using a common language across, between and within enterprises. EPCIS 2.0 supports existing and emerging industry use cases for traceability and supply chain visibility, providing such information as:
 
-Whereabouts of products produced at or shipped from a given facility, to support tracking and tracing
-Aggregation of individual items packed into cases, cases loaded onto pallets, pallets into containers
-Timestamped series of business-relevant sensor data (e.g., for critical mechanical components or in temperature-controlled transports)
-Details on measured concentrations of chemicals and microorganisms, for food safety applications
-Accurate overview of product inventory or equipment availability across networks of distributed locations
-Expiration of perishable assets (e.g., vaccines) to ensure timely use and first-in/first-out distribution
-Certification details associated with harvest, production, shipments and locations, such as reduction of carbon emissions or efficient use of water and land
+* Whereabouts of products produced at or shipped from a given facility, to support tracking and tracing
+* Aggregation of individual items packed into cases, cases loaded onto pallets, pallets into containers
+* Timestamped series of business-relevant sensor data (e.g., for critical mechanical components or in temperature-controlled transports)
+* Details on measured concentrations of chemicals and microorganisms, for food safety applications
+* Accurate overview of product inventory or equipment availability across networks of distributed locations
+* Expiration of perishable assets (e.g., vaccines) to ensure timely use and first-in/first-out distribution
+* Certification details associated with harvest, production, shipments and locations, such as reduction of carbon emissions or efficient use of water and land
 
 ### Tools
 
@@ -34,3 +34,5 @@ EPCIS tools can be found on the Tools page under [EPCIS Tools](Tools#EPCIS)
 
 [EPCIS 1.2 Artifacts](https://www.gs1.org/standards/epcis/artifacts/1-2)
 
+
+[EPCIS 1.2 standarads](https://www.gs1.org/standards/epcis-and-cbv-implementation-guideline/current-standard#Index)

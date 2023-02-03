@@ -6,8 +6,6 @@ The Core Business Vocabulary (CBV) is a companion standard which provides defini
 
 GS1 recognises the constant evolution of business requirements and of the technologies businesses everywhere have come to rely upon. EPCIS supports industry in providing additional transparency about the things they manufacture and distribute. As industry continues its digital transformation to more sustainable and circular supply chains, GS1 has answered this need with improvements to EPCIS. Trading partners now have a standardised method of including sensor data and product and process certifications in their event messages – further enabling use of a common language between systems that must communicate effectively. 
 
-EPCIS / CBV 2.0 represents a major update that provides many new features, and is designed to lower adoption hurdles for businesses and developers. The latest release of EPCIS includes features that enable industry to generate additional value from supply chain events and technical enablers that match the pace of innovations in data sharing.
-
 EPCIS / CBV 2.0 adds support for:
 
 Sensor data for monitoring the condition of assets (e.g., in cold chains) and industrial IoT processes
@@ -29,3 +27,5 @@ Details on measured concentrations of chemicals and microorganisms, for food saf
 Accurate overview of product inventory or equipment availability across networks of distributed locations
 Expiration of perishable assets (e.g., vaccines) to ensure timely use and first-in/first-out distribution
 Certification details associated with harvest, production, shipments and locations, such as reduction of carbon emissions or efficient use of water and land
+
+[EPCIS 1.2 Artifacts](https://www.gs1.org/standards/epcis/artifacts/1-2)

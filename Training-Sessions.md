@@ -40,11 +40,15 @@ Thursday, Jan. 26, 2023.
 
 ## Training Session 3
 
-Thursday, Feb. 2, 2023 (starts @ 5:00pm, which is **30 minutes earlier than previous trainings!**)
+[Recording link](https://wright.webex.com/wright/ldr.php?RCID=0b8316626f575581ff8d87f4b6d3e818)
+
+Password: hEgyH55Z
 
 ### Slides
 
-[Slides Not ready yet!](https://github.com/wrightedu/Make-IT-Wright-2023/raw/main/presentations/Training-Session-3.pdf)
+[Download link for slide deck](https://github.com/wrightedu/Make-IT-Wright-2023/raw/main/presentations/Training-Session-3.pdf)
+
+
 
 ### Video Links
 

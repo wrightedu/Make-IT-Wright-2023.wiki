@@ -29,4 +29,5 @@ Expiration of perishable assets (e.g., vaccines) to ensure timely use and first-
 Certification details associated with harvest, production, shipments and locations, such as reduction of carbon emissions or efficient use of water and land
 
 [EPCIS 1.2 Artifacts](https://www.gs1.org/standards/epcis/artifacts/1-2)
+
 [EPCIS 1.2](https://www.gs1.org/standards/epcis-and-cbv-implementation-guideline/current-standard#Index)

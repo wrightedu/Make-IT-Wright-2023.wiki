@@ -47,8 +47,7 @@ Thursday Feb 2, 2023
 [Download link for slide deck](https://github.com/wrightedu/Make-IT-Wright-2023/raw/main/presentations/Training-Session-3.pdf)
 
 ### Video Links
-[![EPCIS](https://img.youtube.com/vi/xbdFFsI6Reg/0.jpg)](https://www.youtube.com/watch?v=xbdFFsI6Reg)
-[![EPCIS](https://img.youtube.com/vi/xbdFFsI6Reg/0.jpg)](https://youtube.com/EYAKNLP4HsQ)
+[![EPCIS](https://img.youtube.com/vi/xbdFFsI6Reg/0.jpg)](https://youtu.be/EYAKNLP4HsQ)
 [![Example of Supply Chain Traceability - Beef Supply Chain](https://youtu.be/NihkGau2dCQ)
 [![Decoding GS1 Digital Link](https://youtu.be/P8c94KWrzKE)
 [![Bartender Software](https://youtu.be/stviwrbqPJs)

@@ -37,13 +37,13 @@
      width="150" />
 <img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/mojix.jpg" width="200" />
 &nbsp;
-<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/1-impinj-logo-600x400.webp" width="200" />
+<img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/1-impinj-logo-600x400.webp" width="150" />
 &nbsp;
 <img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/NovixxLogo01.png"
      width="135" />
 &nbsp;
 <img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/tsc-printronix-auto-id_logo.png"
-     width="125" />
+     width="150" />
 &nbsp;
 <img src="https://github.com/wrightedu/Make-IT-Wright-2023/blob/main/images/U%20of%20M.png" width="200" />
 &nbsp;
